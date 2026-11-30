@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯November 29, 2026 - [The Invite Nobody Approved: Turning a Low-Severity Bug into Account Takeover](https://medium.com/@arshiashokoufezamir/the-invite-nobody-approved-turning-a-low-severity-bug-into-account-takeover-b8365d6b0fc8?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [I Built a Self-Hosted Monitor That Texts Me When Subdomains Die](https://icecream23.medium.com/i-built-a-self-hosted-monitor-that-texts-me-when-subdomains-die-151847bf7127?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [Professional Bug Bounty Hunting: The Toolset](https://medium.com/techaion/professional-bug-bounty-hunting-the-toolset-f49a757d3087?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Duplicate Account Creation: Uncovering Identity Management and Password Recovery Issues in a Web…](https://medium.com/@neh_7/duplicate-account-creation-uncovering-identity-management-and-password-recovery-issues-in-a-web-534061277a4f?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [A Valid Signature on the Wrong Person: The $100,000 “Sign in with Apple” Bug](https://medium.com/@t4nv1/a-valid-signature-on-the-wrong-person-the-100-000-sign-in-with-apple-bug-6f67b803da7a?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Professional Bug Bounty Hunting](https://medium.com/techaion/professional-bug-bounty-hunting-fa54d1fbabb0?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [How Bug Hunters Win The Race After A Zero-Day Goes Public](https://kd-200.medium.com/how-bug-hunters-win-the-race-after-a-zero-day-goes-public-96a23becd39c?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Azure AD SSO Bypass: From Forged JWT Token to Full Administrative Access](https://medium.com/@BaselHossam/azure-ad-sso-bypass-from-forged-jwt-token-to-full-administrative-access-08787b9e22a1?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [Understanding OS Command Injection: How It Works, How to Identify It, and How to Prevent It | By…](https://radiohackers.com/understanding-os-command-injection-how-it-works-how-to-identify-it-and-how-to-prevent-it-by-2734b9eff3ad?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [The $100 IDOR: One Missing Authorization Check in a Multi-Tenant App](https://medium.com/@yaliyanto97/the-100-idor-one-missing-authorization-check-in-a-multi-tenant-app-90eaa827ea9b?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp](https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [XSS via &lt;base&gt; Tag Injection — Bypassing Imperva WAF](https://medium.com/@sojitrahiren0/xss-via-base-tag-injection-bypassing-imperva-waf-b348a5226787?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Intercepting Windows Desktop App Traffic with Burp Suite &lpar;Thick Client Pentesting Part 1&rpar;](https://medium.com/@adityasingh4180/intercepting-windows-desktop-app-traffic-with-burp-suite-thick-client-pentesting-part-1-e6fea3c4f2b5?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [When a Dot Breaks Your App’s Trust Model &lpar;An Android Deep Link Story&rpar;](https://medium.com/@Blaze29/when-a-dot-breaks-your-apps-trust-model-an-android-deep-link-story-d16b1ad9e4c7?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [Who Needs an Admin Account? Borrowing One Was Enough](https://medium.com/@yosefmostef99/who-needs-an-admin-account-borrowing-one-was-enough-ac3e2dd3dbc2?source=rss------bug_bounty-5) 
 
- - 💯November 29, 2026 - [Twenty-Six Cookies Logged In. The Block Rule Stopped Three.](https://medium.com/codetodeploy/twenty-six-cookies-logged-in-the-block-rule-stopped-three-1a30b0e8743c?source=rss------bug_bounty-5) 
+ - 💯November 30, 2026 - [My First $ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
