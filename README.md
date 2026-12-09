@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 8, 2026 - [TikTok Returns 403 Forbidden? Don’t Worry, I Can Bypass It !](https://medium.com/@0x3oomda/tiktok-returns-403-forbidden-dont-worry-i-can-bypass-it-f035cbb8985d?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [كيف اكتشفت ثغرات صلاحيات وتجاوز دفع في منصة تعليمية — وساعدت في تأمينها](https://0xmohsaar.medium.com/%D9%83%D9%8A%D9%81-%D8%A7%D9%83%D8%AA%D8%B4%D9%81%D8%AA-%D8%AB%D8%BA%D8%B1%D8%A7%D8%AA-%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D9%81%D8%B9-%D9%81%D9%8A-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%88%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA-%D9%81%D9%8A-%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D9%87%D8%A7-f74812f91a32?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [My First High-Severity Bug: Unrestricted SQL Query Execution](https://medium.com/@outlawhotel/my-first-high-severity-finding-unrestricted-sql-query-execution-983e00f52238?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [Advent of Cyber 2026: Next Door Neighbour, TryHackMe Walkthrough](https://medium.com/@angelinemariettacharley/advent-of-cyber-2026-next-door-neighbour-tryhackme-walkthrough-61ef8426e345?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [Unprotected Admin Functionality Explained: Hidden Admin Panel via robots.txt](https://medium.com/@majid.404.pk/unprotected-admin-functionality-explained-hidden-admin-panel-via-robots-txt-408abca27f72?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [I spent 12 hours hunting bugs in a live DeFi protocol. I submitted nothing, on purpose.](https://medium.com/@zidanerare/i-spent-12-hours-hunting-bugs-in-a-live-defi-protocol-i-submitted-nothing-on-purpose-f081f07ad273?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [CVE-2026–110710: Denial of Service in @fastify/multipart via Temporary File Leak on Client…](https://medium.com/@ajithprabhu15/cve-2026-110710-denial-of-service-in-fastify-multipart-via-temporary-file-leak-on-client-e6f0df22a30d?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [Ma première faille en Bug Bounty : comment j’ai contourné une restriction d’accès sur Apache](https://medium.com/@cha0by3/ma-premi%C3%A8re-faille-en-bug-bounty-comment-jai-contourn%C3%A9-une-restriction-d-acc%C3%A8s-sur-apache-c8efe0e9eebd?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [Beldex Privacy Token Standard Audit Contest on HackenProof: Up to $40,000 in Rewards](https://beldexofficial.medium.com/beldex-privacy-token-standard-audit-contest-on-hackenproof-up-to-40-000-in-rewards-e71dd2e349dc?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [Remote Code Execution via Web Shell Upload Explained: PortSwigger File Upload Lab Walkthrough](https://medium.com/@majid.404.pk/remote-code-execution-via-web-shell-upload-explained-portswigger-file-upload-lab-walkthrough-2181ecbfa848?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [Understanding Reflected XSS in JavaScript Template Literals | PortSwigger Lab](https://medium.com/@daboss7er/understanding-reflected-xss-in-javascript-template-literals-portswigger-lab-1fedbc090c44?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [How a Hacker Earned $8,500 in One Day From a Brand-New HackerOne Feature](https://meetcyber.net/how-a-hacker-earned-8-500-in-one-day-from-a-brand-new-hackerone-feature-6c0e32152d30?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [Password Reset Flaw: Verification Code Exposed in the UI](https://medium.com/@ahmedelkaliny832/password-reset-flaw-verification-code-exposed-in-the-ui-090522699f7f?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. &lpar;SSRF&rpar;](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [InsecureBankv2 Walkthrough: Exploiting a Vulnerable Android Banking App &lpar;Part 1&rpar;](https://medium.com/@Mr_Error/insecurebankv2-walkthrough-exploiting-a-vulnerable-android-banking-app-part-1-471ee3d10a3b?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [AI Era, Now We Need More Ethical Hackers](https://medium.com/@himanshusingour7/ai-era-now-we-need-more-ethical-hackers-bceb0de27992?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [P4 Disclosure of Application Technology Stack Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-disclosure-of-application-technology-stack-through-http-response-headers-ce734b48653c?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [AIRecon: Your Own Self-Hosted AI Cybersecurity Agent!](https://medium.com/@pentesterclubpvtltd/airecon-your-own-self-hosted-ai-cybersecurity-agent-04a656fdf22d?source=rss------bug_bounty-5) 
 
- - 💯December 8, 2026 - [Two Accounts, One Swapped ID: IDOR End To End](https://kd-200.medium.com/two-accounts-one-swapped-id-idor-end-to-end-46c0f09f7c19?source=rss------bug_bounty-5) 
+ - 💯December 9, 2026 - [When 207 Million Individually Authorized Requests Add Up to a Privacy Disaster](https://medium.com/@l4zz3rj0d/when-207-million-individually-authorized-requests-add-up-to-a-privacy-disaster-9f0ed1c65f13?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
