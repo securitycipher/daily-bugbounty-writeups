@@ -2,23 +2,21 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 15, 2026 - [Key Fob Replay Attacks: How Thieves Open Cars Over the Air &lpar;and How to Stop Them&rpar;](https://medium.com/@vigneshkumaroffsec/key-fob-replay-attacks-how-thieves-open-cars-over-the-air-and-how-to-stop-them-642a1f195c66?source=rss------bug_bounty-5) 
+ - 💯December 16, 2026 - [I Watched an AI Agent Attack a Server on Its Own: What an Autonomous Pentest Lab Really Shows](https://medium.com/@vigneshkumaroffsec/i-watched-an-ai-agent-attack-a-server-on-its-own-what-an-autonomous-pentest-lab-really-shows-80224674140f?source=rss------bug_bounty-5) 
 
- - 💯December 15, 2026 - [Bug Bounty | When a New Email Inherits an Old Verification](https://medium.com/@amjadsarahna/bug-bounty-when-a-new-email-inherits-an-old-verification-1f624f8a6aa5?source=rss------bug_bounty-5) 
+ - 💯December 16, 2026 - [Business Logic Vulnerabilities: How to Find Them Using Burp Suite](https://osintteam.blog/business-logic-vulnerabilities-how-to-find-them-using-burp-suite-020a912b3267?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding](https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty-5) 
+ - 💯December 16, 2026 - [I Found an Authentication Bypass in Sony Pictures Entertainment. Got Swags :&rpar;](https://osintteam.blog/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-11fea32020fb?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [From Subdomain Enumeration to Hall of Fame: Finding Sensitive Information Exposure at BASF](https://medium.com/@swarooppatil3125/from-subdomain-enumeration-to-hall-of-fame-finding-sensitive-information-exposure-at-basf-c2de9aa37bd0?source=rss------bug_bounty-5) 
+ - 💯December 16, 2026 - [JavaScript Secrets Every Bug Hunter Should Know](https://osintteam.blog/javascript-secrets-every-bug-hunter-should-know-4e725aa702c7?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [The Old Email That Still In The Game : A Web Logic Flaw](https://medium.com/@omarelza3im44/the-old-email-that-still-in-the-game-a-web-logic-flaw-43e4fb29a565?source=rss------bug_bounty-5) 
+ - 💯December 15, 2026 - [Hacker Mindset](https://medium.com/@Vulnerability_researcher/hacker-mindset-acb47a5d9d8b?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [When Deleting an Account Became a $12,000 Security Bug](https://meetcyber.net/when-deleting-an-account-became-a-12-000-security-bug-c29817b65249?source=rss------bug_bounty-5) 
+ - 💯December 15, 2026 - [From APK Analysis to My First Android Vulnerability](https://ultron0e.medium.com/from-apk-analysis-to-my-first-android-vulnerability-0e1624034ad1?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [20 Cybersecurity Concepts Every Programmer Should Master for Safer Code and Systems](https://medium.com/@verylazytech/20-cybersecurity-concepts-every-programmer-should-master-for-safer-code-and-systems-ca3f49e8274a?source=rss------bug_bounty-5) 
+ - 💯December 15, 2026 - [TryHackMe Advent of Cyber 2026 — Day 5: Open House | OSINT Walkthrough](https://mukibas37.medium.com/tryhackme-advent-of-cyber-2026-day-5-open-house-osint-walkthrough-831d38938f81?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [How Stored XSS Really Works — and Why Output Encoding Beats Input Filtering](https://medium.com/@jackbug/how-stored-xss-really-works-and-why-output-encoding-beats-input-filtering-c04099bf5b35?source=rss------bug_bounty-5) 
+ - 💯December 15, 2026 - [Security Updates Explained: How to Read a Patch Note Like a Researcher](https://medium.com/@jackbug/security-updates-explained-how-to-read-a-patch-note-like-a-researcher-f6e3027bd382?source=rss------bug_bounty-5) 
 
- - 💯December 14, 2026 - [I Turned Kaggle into a 0 Cost VPS to Scan GitHub for Leaked Secrets](https://icecream23.medium.com/i-turned-kaggle-into-a-0-cost-vps-to-scan-github-for-leaked-secrets-bada5eed525d?source=rss------bug_bounty-5) 
-
- - 💯December 14, 2026 - [The Anatomy of a JWT: Understanding how JSON Web Tokens &lpar;JWTs&rpar; really work](https://infosecwriteups.com/the-anatomy-of-a-jwt-understanding-how-json-web-tokens-jwts-really-work-4f26e59a610a?source=rss------bug_bounty-5) 
+ - 💯December 15, 2026 - [Local Privilege Escalation in CyberGhost VPN for macOS](https://medium.com/@diego.caridei/local-privilege-escalation-in-cyberghost-vpn-for-macos-d11f8e2e3743?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
