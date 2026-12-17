@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 16, 2026 - [Apple Ignored a Researcher for 5 Months. Then He Published the Exploit.](https://medium.com/@nyna19838/apple-ignored-a-researcher-for-5-months-then-he-published-the-exploit-4938a4dedcfc?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [This time ARTEX got us P1 but ..](https://rschauhan-infosec.medium.com/this-time-artex-got-us-p1-but-3248c5610e23?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [Why “Just Google It” Is Broken for Dorking — And What I Built Instead &lpar;With a Massive Leak &amp; Link…](https://medium.com/@dntaskmehow/why-just-google-it-is-broken-for-dorking-and-what-i-built-instead-with-a-massive-leak-link-bde3529a5efa?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Top 15 XSS Hunting Tools Every Bug Bounty Hunter Should Know | By Samadhan Shimple](https://meetcyber.net/top-15-xss-hunting-tools-every-bug-bounty-hunter-should-know-by-samadhan-shimple-fad07dd80f05?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [Professional Bug Bounty Hunting: Reporting](https://medium.com/techaion/professional-bug-bounty-hunting-reporting-7c83930f95b4?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [How to Start Bug Bounty Hunting: A Complete Beginner’s Roadmap | By Samadhan Shimple](https://medium.com/bug-bounty-hunting/how-to-start-bug-bounty-hunting-a-complete-beginners-roadmap-by-samadhan-shimple-cc6ee1645c1e?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [How I Found a Critical SQL Injection in Software Used by 100+ Indian Governments…](https://medium.com/@chauhansarthak3212/how-i-found-a-critical-sql-injection-in-software-used-by-100-indian-governments-48fcd2e9f166?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Prompt Injection That Actually Pays: Hacking AI Support Agents](https://kd-200.medium.com/prompt-injection-that-actually-pays-hacking-ai-support-agents-dd28d9d7cf58?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [When “Run Python” Is a Feature: Escaping a Well-Built Sandbox Through /proc](https://medium.com/@kenjisubagja/when-run-python-is-a-feature-escaping-a-well-built-sandbox-through-proc-46442adb1963?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Eight Requests: Finding a Blind SQL Injection in NASA&#39;s GLOBE Staging Server](https://arjunjaincs.medium.com/eight-requests-finding-a-blind-sql-injection-in-nasas-globe-staging-server-2b4117355f3c?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [The Professional Penetration Testing Lifecycle: An End-to-End Guide](https://meetcyber.net/the-professional-penetration-testing-lifecycle-an-end-to-end-guide-e0ae4745db38?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Fuzzing Deeper: Uncovering High-Impact Information Disclosure Vulnerabilities in Practice](https://medium.com/@Mthirup/fuzzing-deeper-uncovering-high-impact-information-disclosure-vulnerabilities-in-practice-5f032c30944c?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [Nuclei Templates With AI, Proven In A Lab](https://kd-200.medium.com/nuclei-templates-with-ai-proven-in-a-lab-3e949f4b5944?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Abusing AWS S3 Pre-Signed URLs](https://medium.com/@sebasvargas2/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [Cross-Instance JWT Trust: How One Signing Key Broke Tenant Isolation Across an Entire WAF Fleet](https://medium.com/@abdoalkaser53/cross-instance-jwt-trust-how-one-signing-key-broke-tenant-isolation-across-an-entire-waf-fleet-a100b5e68674?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Hunting Ghost Data: The Story Behind a Legacy Flag Nobody Noticed](https://infosecwriteups.com/hunting-ghost-data-the-story-behind-a-legacy-flag-nobody-noticed-a94df56692f6?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [I Solved All 11 PortSwigger CSRF Labs Using Caido &lpar;No Burp Suite&rpar;](https://medium.com/@muhammad-ayan-cyber/i-solved-all-11-portswigger-csrf-labs-using-caido-no-burp-suite-7cb689ff31bc?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [Can You Hack a Delivery Drone? Exploring the Cybersecurity Vulnerabilities of Autonomous Aircraft](https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/can-you-hack-a-delivery-drone-exploring-the-cybersecurity-vulnerabilities-of-autonomous-aircraft-d553d41c8875?source=rss------bug_bounty-5) 
 
- - 💯December 16, 2026 - [A reflection is not a vulnerability](https://anmolksachan.medium.com/a-reflection-is-not-a-vulnerability-be035600464e?source=rss------bug_bounty-5) 
+ - 💯December 17, 2026 - [How a Stored XSS in an Admin Panel Earned Me US$100](https://medium.com/@madhavanrayzz/how-a-stored-xss-in-an-admin-panel-earned-me-us-100-88621771ec5e?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
