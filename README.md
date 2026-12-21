@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 20, 2026 - [The 2026 Bug Bounty Economy In Numbers](https://kd-200.medium.com/the-2026-bug-bounty-economy-in-numbers-d6414d5dbca0?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [The Vendor Shipped the Bug. The Deployment Made It Critical.](https://0xsponge.medium.com/the-vendor-shipped-the-bug-the-deployment-made-it-critical-020e38f9ffc0?source=rss------bug_bounty-5) 
 
- - 💯December 20, 2026 - [How I Took Over an Admin Account for $29 &lpar;No Exploit Required&rpar;](https://hellokbit.medium.com/how-i-took-over-an-admin-account-for-29-no-exploit-required-83926dda0d9b?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Username Enumeration via Response Timing Explained: PortSwigger Authentication Lab Walkthrough](https://medium.com/@majid.404.pk/username-enumeration-via-response-timing-explained-portswigger-authentication-lab-walkthrough-fd1fe821b3d0?source=rss------bug_bounty-5) 
 
- - 💯December 20, 2026 - [OWASP Top 10 Explained With Real Attack Examples Every Tester Should Know](https://nitingavhane.medium.com/owasp-top-10-explained-with-real-attack-examples-every-tester-should-know-88571586d4e0?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [I Studied 5 Real Bug Bounty Reports as a Beginner-Here’s What Actually Matters | By Samadhan…](https://samadhanshimple.medium.com/i-studied-5-real-bug-bounty-reports-as-a-beginner-heres-what-actually-matters-by-samadhan-596bf373c3c5?source=rss------bug_bounty-5) 
 
- - 💯December 20, 2026 - [From Vulnerability Discovery to Responsible Disclosure](https://medium.com/@reblinecybersec/from-vulnerability-discovery-to-responsible-disclosure-13df3aa9e97b?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Zero Click Email Verification Bypass $$](https://medium.com/@ankitrathva/zero-click-email-verification-bypass-8b0f6662a2c3?source=rss------bug_bounty-5) 
 
- - 💯December 20, 2026 - [Server-Side Includes &lpar;SSI&rpar; Injection: A Complete Guide to Understanding, Testing, and Preventing It…](https://samadhanshimple.medium.com/server-side-includes-ssi-injection-a-complete-guide-to-understanding-testing-and-preventing-it-427dfee2dfff?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [How to Use the Wayback Machine for Bug Hunting: Find Hidden Endpoints and Forgotten Vulnerabilities](https://meetcyber.net/how-to-use-the-wayback-machine-for-bug-hunting-find-hidden-endpoints-and-forgotten-vulnerabilities-50fef5aa92aa?source=rss------bug_bounty-5) 
 
- - 💯December 20, 2026 - [Recon Automation: Building Your Own Security Research Workflow](https://medium.com/@reblinecybersec/recon-automation-building-your-own-security-research-workflow-2dc4855f9209?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Singapore GovTech GBBP — Bug Bounty Opportunity](https://medium.com/@webdev.carlos569/singapore-govtech-gbbp-bug-bounty-opportunity-183760e773b1?source=rss------bug_bounty-5) 
 
- - 💯December 19, 2026 - [Hooking React Native JS Code with Frida by Modifying the Hermes Engine](https://medium.com/@Ano_F_/hooking-react-native-js-code-with-frida-by-modifying-the-hermes-engine-2ab403492cde?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Modern Web Reconnaissance &amp; Fingerprinting Guide: httpx vs. WhatWeb vs. VanguardHTTP](https://synthex.medium.com/modern-web-reconnaissance-fingerprinting-guide-httpx-vs-whatweb-vs-vanguardhttp-efd0eafe1988?source=rss------bug_bounty-5) 
 
- - 💯December 19, 2026 - [Docker For Hackers — What Docker Is and Why Hackers Should Use It — Part 1](https://medium.com/@cybersecplayground/docker-for-hackers-what-docker-is-and-why-hackers-should-use-it-part-1-9035ef9202fa?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Attackers Are Stealing Claude Code and Codex Logins Through Your Vite Dev Server](https://medium.com/@vedanthore/attackers-are-stealing-claude-code-and-codex-logins-through-your-vite-dev-server-6701414521f7?source=rss------bug_bounty-5) 
 
- - 💯December 19, 2026 - [From Zero to AI-Assisted Bug Bounty: My 2026–2027 Research Journey](https://medium.com/@rahultandale024/from-zero-to-ai-assisted-bug-bounty-my-2026-2027-research-journey-9cbfb5255389?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Cross-site scripting portswigger labs: part 1](https://medium.com/@spoorthi002/cross-site-scripting-portswigger-labs-part-1-83367bce0576?source=rss------bug_bounty-5) 
 
- - 💯December 19, 2026 - [Why does every single one of your bugs turn out to be a duplicate?](https://medium.com/@viratavi1223/why-does-every-single-one-of-your-bugs-turn-out-to-be-a-duplicate-23c1d4324371?source=rss------bug_bounty-5) 
+ - 💯December 21, 2026 - [Depth Beats Breadth: $76K From One Program](https://kd-200.medium.com/depth-beats-breadth-76k-from-one-program-cd7c33e5b1ae?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
