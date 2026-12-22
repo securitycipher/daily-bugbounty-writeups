@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 21, 2026 - [The Vendor Shipped the Bug. The Deployment Made It Critical.](https://0xsponge.medium.com/the-vendor-shipped-the-bug-the-deployment-made-it-critical-020e38f9ffc0?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [My First Valid High-Severity Finding: The Bug I Almost Missed](https://medium.com/@omarmohamedelsayed9009/my-first-valid-high-severity-finding-the-bug-i-almost-missed-2c996b0a12bf?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Username Enumeration via Response Timing Explained: PortSwigger Authentication Lab Walkthrough](https://medium.com/@majid.404.pk/username-enumeration-via-response-timing-explained-portswigger-authentication-lab-walkthrough-fd1fe821b3d0?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [Vuldroid Walkthrough: Exploiting a Vulnerable Android App &lpar;Part 1&rpar;](https://medium.com/@Mr_Error/vuldroid-walkthrough-exploiting-a-vulnerable-android-app-part-1-9bb761aacb8a?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [I Studied 5 Real Bug Bounty Reports as a Beginner-Here’s What Actually Matters | By Samadhan…](https://samadhanshimple.medium.com/i-studied-5-real-bug-bounty-reports-as-a-beginner-heres-what-actually-matters-by-samadhan-596bf373c3c5?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [Things I Always Check for Broken Access Control in a Web App](https://medium.com/@vedanthore/things-i-always-check-for-broken-access-control-in-a-web-app-c467383677a6?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Zero Click Email Verification Bypass $$](https://medium.com/@ankitrathva/zero-click-email-verification-bypass-8b0f6662a2c3?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [How a fake “Changelly bug” hides crypto stealing malware inside a Google Sheet](https://medium.com/@pphreak313/how-a-fake-changelly-bug-hides-crypto-stealing-malware-inside-a-google-sheet-7552d5febc02?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [How to Use the Wayback Machine for Bug Hunting: Find Hidden Endpoints and Forgotten Vulnerabilities](https://meetcyber.net/how-to-use-the-wayback-machine-for-bug-hunting-find-hidden-endpoints-and-forgotten-vulnerabilities-50fef5aa92aa?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [IIS2Bleed &lpar;CVE-2026–145705&rpar;: The Memory Leak That Hands Attackers Your Secrets](https://medium.com/@vigneshkumaroffsec/iis2bleed-cve-2026-145705-the-memory-leak-that-hands-attackers-your-secrets-4e9d672d7a2a?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Singapore GovTech GBBP — Bug Bounty Opportunity](https://medium.com/@webdev.carlos569/singapore-govtech-gbbp-bug-bounty-opportunity-183760e773b1?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [While auditing popular WordPress plugins for client-side and server-side security flaws, I came…](https://medium.com/@iam.mahdirezaie/how-a-single-missing-brace-led-to-stored-xss-in-persian-elementor-2-8-4-e9e900805cdf?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Modern Web Reconnaissance &amp; Fingerprinting Guide: httpx vs. WhatWeb vs. VanguardHTTP](https://synthex.medium.com/modern-web-reconnaissance-fingerprinting-guide-httpx-vs-whatweb-vs-vanguardhttp-efd0eafe1988?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [The Report Is The Product: How $75K Became $90K](https://kd-200.medium.com/the-report-is-the-product-how-75k-became-90k-a27b7b4129ce?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Attackers Are Stealing Claude Code and Codex Logins Through Your Vite Dev Server](https://medium.com/@vedanthore/attackers-are-stealing-claude-code-and-codex-logins-through-your-vite-dev-server-6701414521f7?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [How Bug Bounty Hunters Exploit SSO — Stories from Real Paid Bugs worth $$](https://rschauhan-infosec.medium.com/how-bug-bounty-hunters-exploit-sso-stories-from-real-paid-bugs-worth-9db135e2dbc7?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Cross-site scripting portswigger labs: part 1](https://medium.com/@spoorthi002/cross-site-scripting-portswigger-labs-part-1-83367bce0576?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection](https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty-5) 
 
- - 💯December 21, 2026 - [Depth Beats Breadth: $76K From One Program](https://kd-200.medium.com/depth-beats-breadth-76k-from-one-program-cd7c33e5b1ae?source=rss------bug_bounty-5) 
+ - 💯December 22, 2026 - [How an Image Proxy Endpoint Turned Into an Internal Port Scanner](https://medium.com/@jhack4356/how-an-image-proxy-endpoint-turned-into-an-internal-port-scanner-dadc96ddd6e0?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
