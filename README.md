@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 24, 2026 - [Day 1 : Understanding and Testing BOLA &lpar;IDOR&rpar;](https://medium.com/@pastinsecondssss/day-1-understanding-and-testing-bola-idor-3947025fb79d?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [Attackers Escaped the AI Sandbox — and Ran Code on ServiceNow With No Login](https://medium.com/@vedanthore/attackers-escaped-the-ai-sandbox-and-ran-code-on-servicenow-with-no-login-71d0f139a2eb?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [10 Valid Bugs in 10 Days: How Manual Hacking + AI Cracked a 3-Year-Old Program](https://zuksh.medium.com/10-valid-bugs-in-10-days-how-manual-hacking-ai-cracked-a-3-year-old-program-f220c386c187?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [From a Hardcoded API Key to Production Employee Data](https://erfix.medium.com/from-a-hardcoded-api-key-to-production-employee-data-0bdfbacb4f1b?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [The Login Page Was Locked. The Server Actions Weren’t.](https://medium.com/@ramshath1999/the-login-page-was-locked-the-server-actions-werent-fc9094e3eae5?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [The Dark Side of Cybersecurity: 10 Profitable Black Hat Methods That Make Real Money](https://medium.com/@indiedevadi/the-dark-side-of-cybersecurity-10-profitable-black-hat-methods-that-make-real-money-b09f6081652d?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [How I found vulnerability on Apple.](https://medium.com/@diwantaha8/how-i-found-vulnerability-on-apple-4ca5bed0e3d6?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [From Reconnaissance to Responsible Disclosure: A Web Security Research Case Study](https://medium.com/@kerollosatef2005/from-reconnaissance-to-responsible-disclosure-a-web-security-research-case-study-d28967589a37?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [I Gave Kali Linux an AI Agent — Then Built a Fence Around It](https://medium.com/@enendugodwin/i-gave-kali-linux-an-ai-agent-then-built-a-fence-around-it-065a8d9f2d3d?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [15 Kubernetes Commands Every Pentester Should Know &lpar;Step-by-Step Guide&rpar;](https://medium.com/@verylazytech/15-kubernetes-commands-every-pentester-should-know-step-by-step-guide-55cfd188b934?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [12 Dependency Security Tools Every Developer Should Know: Master Your Supply Chain Defense](https://medium.com/@verylazytech/12-dependency-security-tools-every-developer-should-know-master-your-supply-chain-defense-f8544f61295b?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [Google Cloud SSRF: Stealing OAuth Tokens via GET](https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [P3 Sensitive Information Exposed Through Android Application Logs &lpar;Logcat&rpar;](https://medium.com/@akashmotkar001/p3-sensitive-information-exposed-through-android-application-logs-logcat-d835c7a8eb3a?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [HackerOne Account Takeover via SCIM Provisioning](https://masimshahzad.medium.com/hackerone-account-takeover-via-scim-provisioning-8639ca78d73f?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [GitLab Privilege Escalation: $12K Project Template Flaw](https://masimshahzad.medium.com/gitlab-privilege-escalation-12k-project-template-flaw-4213970e100b?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [Slack SAML Auth Bypass: $3K Confused Deputy Flaw](https://masimshahzad.medium.com/slack-saml-auth-bypass-3k-confused-deputy-flaw-f5846dbf5c07?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [PlayStation Now RCE: Local WebSocket Origin Flaw](https://masimshahzad.medium.com/playstation-now-rce-local-websocket-origin-flaw-f5939a12db7e?source=rss------bug_bounty-5) 
+ - 💯December 25, 2026 - [SQL Injection Still Works: Modern Detection Techniques for Web Pentesters](https://nitingavhane.medium.com/sql-injection-still-works-modern-detection-techniques-for-web-pentesters-3f7017e46ce0?source=rss------bug_bounty-5) 
 
- - 💯December 24, 2026 - [Dropbox SSRF: $27K URL Parser Confusion Flaw](https://masimshahzad.medium.com/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4?source=rss------bug_bounty-5) 
+ - 💯December 24, 2026 - [The Bank Subdomain Nobody Owned: A Dangling CNAME to a Website Builder](https://medium.com/@omar.riadd/the-bank-subdomain-nobody-owned-a-dangling-cname-to-a-website-builder-bfb262d4241d?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
