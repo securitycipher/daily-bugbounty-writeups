@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯December 28, 2026 - [Your AI Agents Are Wide Open: How to Detect Unauthenticated MCP Servers in 60 Seconds](https://medium.com/@Chinmay-Divekar/your-ai-agents-are-wide-open-how-to-detect-unauthenticated-mcp-servers-in-60-seconds-0a6edc9b2a87?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Authentication Bypass Explained: Authentication Bypass via Flawed State Machine — PortSwigger Lab…](https://medium.com/@majid.404.pk/authentication-bypass-explained-authentication-bypass-via-flawed-state-machine-portswigger-lab-89d1f3fa8079?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [Hack the Like Button: My Business Logic Playbook](https://thexssrat.medium.com/hack-the-like-button-my-business-logic-playbook-54763a3f2362?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Bug Bounty Hunting: A Beginner’s Journey, Lessons, and Things I Wish I Knew Earlier | By Samadhan…](https://samadhanshimple.medium.com/bug-bounty-hunting-a-beginners-journey-lessons-and-things-i-wish-i-knew-earlier-by-samadhan-230fcbe81c16?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [Open Redirect Chains: How a “Harmless” Bug Becomes a Real Exploit](https://hackersatty.medium.com/open-redirect-chains-how-a-harmless-bug-becomes-a-real-exploit-835c410f2d27?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [The Free AI Stack I’d Set Up If I Started Bug Bounty Today](https://kd-200.medium.com/the-free-ai-stack-id-set-up-if-i-started-bug-bounty-today-cc300a8280fa?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [Information Disclosure Explained: Version Control History — PortSwigger Lab Walkthrough](https://medium.com/@majid.404.pk/information-disclosure-explained-version-control-history-portswigger-lab-walkthrough-804bd0897921?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Halo2Shell: One Anonymous Ticket Took Over the Help Desk Server](https://medium.com/@vedanthore/halo2shell-one-anonymous-ticket-took-over-the-help-desk-server-2983d3231de3?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [The Art of Bug Hunting: Beyond the Basics How to Find Vulnerabilities Others Miss | By Samadhan…](https://medium.com/bug-bounty-hunting/the-art-of-bug-hunting-beyond-the-basics-how-to-find-vulnerabilities-others-miss-by-samadhan-48bd62330af7?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Vuldroid Walkthrough: Exploiting a Vulnerable Android App &lpar;Part 2&rpar;](https://medium.com/@Mr_Error/vuldroid-walkthrough-exploiting-a-vulnerable-android-app-part-2-2188d709b976?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [Cybertron: The Next Generation of Autonomous Security Intelligence!](https://medium.com/@pentesterclubpvtltd/cybertron-the-next-generation-of-autonomous-security-intelligence-4f409bc6b5b0?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [How a Single “URL” Field Let Me Take Over Any Account With Just an Email](https://medium.com/@darpan.patel5323/how-a-single-url-field-let-me-take-over-any-account-with-just-an-email-8dad189686c0?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [An AI Hit #1 on HackerOne. AI Slop Ended curl’s Bug Bounty. Where Does That Leave You?](https://kd-200.medium.com/an-ai-hit-1-on-hackerone-ai-slop-ended-curls-bug-bounty-where-does-that-leave-you-1961422d916e?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Information disclosure labs walkthrough](https://medium.com/@spoorthi002/information-disclosure-labs-walkthrough-96287a542454?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [A Paid Membership Is Just Another Mailing List: Broken Access Control Through a Shared Group ID](https://medium.com/@zyadatef2462003/a-paid-membership-is-just-another-mailing-list-broken-access-control-through-a-shared-group-id-5c5354521d16?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [How a ₹2,000 Payment Was Manipulated to ₹20: A Real-World Business Logic Vulnerability](https://medium.com/@udaydixit987/how-a-2-000-payment-was-manipulated-to-20-a-real-world-business-logic-vulnerability-e91c4fc7c844?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [CVE-2026–151070: One Missing Backslash, One Critical PHP SQL Injection](https://bugbountywizard.app/cve-2026-151070-one-missing-backslash-one-critical-php-sql-injection-715683349058?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Bypassing an Authentication Step-Up: How a Cancelled Login Was Resumed Without Verification](https://medium.com/@redhunter01/bypassing-an-authentication-step-up-how-a-cancelled-login-was-resumed-without-verification-a96140144b8f?source=rss------bug_bounty-5) 
 
- - 💯December 28, 2026 - [Attackers Are Hitting PaperCut With AI-Built Zero-Days — and There Is No Patch Until Dec 28 ️](https://medium.com/@vedanthore/attackers-are-hitting-papercut-with-ai-built-zero-days-and-there-is-no-patch-until-dec-28-%EF%B8%8F-06588f6cff62?source=rss------bug_bounty-5) 
+ - 💯December 29, 2026 - [Bug Bounty Hunting: How Security Researchers Discover Hidden Security Flaws](https://medium.com/@fabinaqnayds/bug-bounty-hunting-how-security-researchers-discover-hidden-security-flaws-d0ecb954afa9?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
