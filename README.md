@@ -2,23 +2,23 @@
 This repository contains Bug Bounty writeups
 
 <!-- BLOG-POST-LIST:START -->
- - 💯January 1, 2027 - [Blind OS Command Injection Explained: Output Redirection to the Web Root — PortSwigger Lab…](https://medium.com/@majid.404.pk/blind-os-command-injection-explained-output-redirection-to-the-web-root-portswigger-lab-d6444f214c86?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [20 Active Directory Workflows Every Red Teamer Should Master: Step-by-Step Guide](https://medium.com/@verylazytech/20-active-directory-workflows-every-red-teamer-should-master-step-by-step-guide-66fa7b2471e1?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Recon Methodology for Bug Bounty Hunters: How I Find Attack Surfaces Others Miss | By Samadhan…](https://samadhanshimple.medium.com/recon-methodology-for-bug-bounty-hunters-how-i-find-attack-surfaces-others-miss-by-samadhan-f80ee7a0b2c1?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [How AI Is Changing Bug Bounty Hunting &lpar;and What Still Needs a Human&rpar;](https://nitingavhane.medium.com/how-ai-is-changing-bug-bounty-hunting-and-what-still-needs-a-human-0cb895af4ec4?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Happy New Year, Hackers!](https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/happy-new-year-hackers-411471488c3d?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [JWT Detection: Five Checks Before You Trust That Token](https://medium.com/@shadyfarouk1986/jwt-detection-five-checks-before-you-trust-that-token-d85994e68ee6?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [AI Will Invent a CVE With a Straight Face. Run This 3-Step Check First.](https://kd-200.medium.com/ai-will-invent-a-cve-with-a-straight-face-run-this-3-step-check-first-abbce43a5af5?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [How I Used OpenCode and AI to Solve a Complete Cybersecurity Lab](https://medium.com/@rahultandale024/how-i-used-opencode-and-ai-to-solve-a-complete-cybersecurity-lab-15705ff3713f?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Priyanshu Kumar Thakur &lpar;gravion-ux&rpar; — Delhi NCR Cybersecurity Researcher: 2027 Profile](https://medium.com/@priyanshukumarthakur937/priyanshu-kumar-thakur-gravion-ux-delhi-ncr-cybersecurity-researcher-2027-profile-7c41e9cac2ec?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [12 Web Application Security Skills to Build in 2027 as a Security Researcher](https://nitingavhane.medium.com/12-web-application-security-skills-to-build-in-2027-as-a-security-researcher-d22f887eeebb?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Types of SQL Injection: In-Band, Blind and Out-of-Band](https://medium.com/@ph620095/types-of-sql-injection-in-band-blind-and-out-of-band-762ab7473521?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [Stop Renting Your Security: Build a Self-Hosted AI Pentesting Agent Instead | By Samadhan Shimple](https://samadhanshimple.medium.com/stop-renting-your-security-build-a-self-hosted-ai-pentesting-agent-instead-by-samadhan-shimple-9e74aafa09d5?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Pink Ranger Hacker Martha Root: How an Exposed .git Folder Sank a Spy-Cam Site](https://radiohackers.com/pink-ranger-hacker-martha-root-how-an-exposed-git-folder-sank-a-spy-cam-site-95b13c664e15?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [Pentest Screenshot Redaction on Mac: Burp Cookies, PNG Metadata &amp; Blur Leaks Tested &lpar;2027&rpar;](https://medium.com/@hello_60977/pentest-screenshot-redaction-on-mac-burp-cookies-png-metadata-blur-leaks-tested-2027-121e24767c06?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Advanced Race Condition Detection: Finding Limit-Overrun Bugs With the Single-Packet Attack](https://medium.com/@shadyfarouk1986/advanced-race-condition-detection-finding-limit-overrun-bugs-with-the-single-packet-attack-02410ca6f2fb?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [One Click to Full Account Takeover: Exploiting a JavaScript Link Injection in a Collaborative…](https://medium.com/@redhunter01/one-click-to-full-account-takeover-exploiting-a-javascript-link-injection-in-a-collaborative-b7931584b98d?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [Mastering IDOR: From One Small Number to Full Account Takeover — 29 Methods Explained](https://santhosh-adiga-u.medium.com/mastering-idor-from-one-small-number-to-full-account-takeover-29-methods-explained-9ef387ae6949?source=rss------bug_bounty-5) 
+ - 💯January 2, 2027 - [Day 2/300 — PortSwigger Lab2:SQL injection vulnerability allowing login bypass](https://medium.com/@mr_un533n/day-2-300-portswigger-lab2-sql-injection-vulnerability-allowing-login-bypass-c25c62bd90aa?source=rss------bug_bounty-5) 
 
- - 💯January 1, 2027 - [How a Hidden Admin Page Let Any Seller Post “Official” Guides to Every User](https://medium.com/@omarshehab120/how-a-hidden-admin-page-let-any-seller-post-official-guides-to-every-user-e740e6e0ee63?source=rss------bug_bounty-5) 
+ - 💯January 1, 2027 - [How AI Agents Probed HaloPSA Weeks Before the Halo2Shell Zero-Day](https://medium.com/@kreggscode/how-ai-agents-probed-halopsa-weeks-before-the-halo2shell-zero-day-3ba8697a17ef?source=rss------bug_bounty-5) 
 <!-- BLOG-POST-LIST:END -->
